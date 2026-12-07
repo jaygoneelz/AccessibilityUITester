@@ -68,6 +68,8 @@ _AccessibilityTester/
 
 `Runtime/` has no dependency on `UnityEditor`, so none of it gets stripped from a player build. This is where the actual logic lives, one folder per module. `Editor/` is the EditorWindow itself plus a small bridge class per module that wires the Runtime logic up to buttons and fields in the tool window. `Tests/` and `TestAssets/` only matter if you clone the repo; they're left out of the exported `.unitypackage` on purpose, since there's no reason to ship test scaffolding to someone who just wants the tool.
 
+For a closer look at how the classes fit together, [docs/Design.md](docs/Design.md) covers the component diagram, the event flow through `CoreManager` and each module's runtime behaviour.
+
 ## Quick start
 
 1. **Window → Accessibility UI Tester** to open the tool.
